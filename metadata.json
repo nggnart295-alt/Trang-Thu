@@ -1,0 +1,6 @@
+{
+  "name": "Biệt Đội Giải Mã – Nhiệm Vụ Của Gia Đình",
+  "description": "Game giáo dục Toán lớp 9 tương tác giải hệ phương trình bằng phương pháp thế cùng gia đình và NPC Bố tích hợp Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
